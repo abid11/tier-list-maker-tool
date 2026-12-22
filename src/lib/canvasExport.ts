@@ -290,7 +290,7 @@ export async function exportTierListAsPng(state: TierListState): Promise<string>
   ctx.font = `500 12px ${fontFamily}`;
   ctx.textAlign = 'left';
   ctx.textBaseline = 'middle';
-  ctx.fillText('tier-list-maker-tool.vercel.app', outerPadding, canvasHeight - outerPadding / 2 - 4);
+  ctx.fillText('tier-list-maker-tool-eta.vercel.app', outerPadding, canvasHeight - outerPadding / 2 - 4);
 
   const safeSlug = cleanTitle
     .toLowerCase()

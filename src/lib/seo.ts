@@ -1,4 +1,4 @@
-export const SITE_BASE_URL = 'https://tier-list-maker-tool.vercel.app';
+export const SITE_BASE_URL = 'https://tier-list-maker-tool-eta.vercel.app';
 
 interface PageMeta {
   title: string;
