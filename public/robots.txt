@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tier-list-maker-tool.vercel.app/sitemap.xml
